@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="stylesheet" href="style.css">
+        <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+    <div class="contaner">
+        <div class="inbox">
+            <input id="inputfild" type="text" placeholder="Please Enter Your Task...">
+            <button id="addbtn">&#43;</button>
+        </div>
+
+        <div class="tasks">
+            <div><span class="ass_task">Demo Task...</span><button id="removebtn"><i class="material-icons">delete</i></button></div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    let addBtn = document.querySelector("#addbtn");
+    let inputfild = document.querySelector("#inputfild");
+    let tasks = document.querySelector(".tasks");
+
+    // let removebtn = document.querySelector("#removebtn");
+
+
+
+    // console.log(text.innerText)
+
+    let mainfunction = ()=>{
+          let text = document.querySelector(".ass_task");
+
+        if(inputfild.value == ""){
+            alert("please Enter your task");
+        }
+        else if(inputfild.value == text?.innerText){
+            console.log("thanks");
+        }
+        else{
+
+        tasks.innerHTML += `<div>
+                <span class="ass_task">${inputfild.value}</span>
+                <button id="removebtn"><i class="material-icons">delete</i></button>
+                </div>`
+            }
+
+            inputfild.value = "";
+    }
+    
+
+    addBtn.addEventListener("click", ()=>{
+          mainfunction();
+    });
+
+    inputfild.addEventListener("keypress", (e)=>{
+        if(e.code === "Enter"){
+            mainfunction(); 
+        }
+           
+    })
+    document.addEventListener("click", (e)=>{
+       let comlatedtask = e.target.closest("span");
+       if(comlatedtask?.id == 'ass_task' ){
+        console.log("closed");
+       }
+
+
+    })
+
+
+    // tasks.addEventListener("click", (e)=>{
+    //     if(e.target.tagName === "div"){
+    //         console.log("saifbhai");
+    //     }
+
+    //     else if(e.target.id === "removebtn"){
+    //         e.target.parentElement.remove();
+    //     }
+    // });
+
+
+    document.addEventListener("click", (e)=>{
+        const deleteBtn = e.target.closest("button");
+        if(deleteBtn?.id == 'removebtn'){
+            deleteBtn.parentElement.remove();
+        }
+    })
+
+
+
+
+    
+
+
+
+</script>
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,90 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: #0D1164;
+}
+
+.contaner{
+    position: absolute;
+    transform: translate(-50%, -50%);
+    top: 50%;
+    left: 50%;
+    padding: 20px;
+    background-color: #F6F1E9;
+    border-radius: 20px;
+    width: 40%;
+    /* max-height: 500px; */
+    /* overflow: hidden; */
+}
+
+.inbox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding-bottom: 10px; */
+    border-bottom: 4px solid #640D5F;
+    background-color: #fff;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.inbox input{
+    color: #640D5F;
+    background-color: #fff;
+    outline: none;
+    /* border: 2px solid #640D5F; */
+    border: none;
+    padding: 8px 20px;
+    font-size: 16px;
+    width: 70%;
+}
+
+.inbox button{
+    color: #fff;
+    background-color: #640D5F;
+    padding: 8px 20px;
+    font-size: 18px;
+    font-weight: 900;
+    border: none;
+    border-radius: 8px;
+    transition: all .2s ease;
+    cursor: pointer;
+}
+
+.inbox button:hover{
+    background-color: #640d60e9;
+}
+
+
+.material-icons{
+    color: #fff;
+}
+
+
+.tasks{
+    margin-top: 100px;
+}
+
+.tasks div button{
+    background-color: #EA2264;
+    padding: 10px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+}
+
+
+.tasks div{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #fff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    margin: 5px 0;
+}
